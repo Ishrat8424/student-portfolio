@@ -1,0 +1,43 @@
+/* Custom styles for a vibrant, neon design */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0a0a1a; /* Very dark blue/black background */
+    background-image: linear-gradient(to right top, #0a0a1a, #1e1b4b); /* Dark blue to indigo */
+}
+/* Neon gradient text for headings */
+.gradient-text {
+    background: linear-gradient(to right, #f472b6, #60a5fa); /* Pink to Blue */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+/* Style for the active navigation link */
+.nav-link.active {
+    background-image: linear-gradient(to right, #d946ef, #3b82f6); /* Fuchsia to Blue */
+    color: white;
+    box-shadow: 0 4px 14px 0 rgba(217, 70, 239, 0.3);
+}
+/* Custom card styling for dark theme */
+.card {
+    background-color: rgba(17, 24, 39, 0.7); /* gray-900 with transparency */
+    border-radius: 0.75rem;
+    border: 1px solid rgba(55, 65, 81, 0.7);
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    transition: all 0.3s ease-in-out;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(192, 132, 252, 0.2); /* Neon purple glow */
+    border-color: rgba(192, 132, 252, 0.3);
+}
+/* Skill tag hover effect */
+.skill-tag {
+    transition: all 0.2s ease-in-out;
+}
+.skill-tag:hover {
+    transform: scale(1.05);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
